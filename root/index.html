@@ -1,0 +1,204 @@
+---
+layout: default
+body_class: page-home
+---
+{% assign sorted = site.projects | sort: "order" %}
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <h1 class="hero-name">Max Rygan </h1>   
+          
+        <p class="hero-lede">
+          I help teams spend less time on repetitive work and more on decisions, using data and automation.
+        </p>
+       <!---- <p class="hero-where">Business Information Systems student, University of Galway</p> ifk if thats neeed--> 
+      </div>
+
+      <div class="welcome">
+        <span class="visually-hidden">Fáilte!</span>
+        <span class="welcome-word" id="animated-text" aria-hidden="true">Fáilte!</span>
+      </div>
+    </div>
+    {% include waves.html class="waves-hero" %}
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <h2 id="about-title">About me</h2>
+        <p>
+         I'm in my final years of Business Information Systems at the University of Galway,
+         recently returned from my placement in Shannon, Ireland, where I worked as a Business Systems Analyst Intern at Frontier Scientific Solutions.
+        </p>
+        <p>
+         Before Ireland, I was a CRM Analyst at Slovakia's largest electronics retailer, 
+         then a junior data analyst at Cofidis, where I built the bank's automated report delivery on my own.
+         I am looking for AI related roles, data analysis, or business systems roles in Ireland, ideally in Galway or Dublin.
+        </p>
+        <p><a class="text-link" href="#projects">See my projects</a></p>
+      </div>
+
+      <ol class="timeline" aria-label="Experience, most recent first">
+
+        <li>
+          <span class="tl-when">2024 – now</span>
+          <span class="tl-what">BSc Business Information Systems</span>
+          <span class="tl-where">University of Galway, including a study abroad semester
+            at the University of North Carolina Wilmington (2025)</span>
+        </li> 
+        <li>
+          <span class="tl-when">2026</span>
+          <span class="tl-what">Business Systems Analyst Intern</span>
+          <span class="tl-where">Frontier Scientific Solutions, Shannon</span>
+        </li>
+        <li>
+          <span class="tl-when">2022 – 2023</span>
+          <span class="tl-what">Junior Data Analyst</span>
+          <span class="tl-where">Cofidis, Bratislava</span>
+        </li>
+        <li>
+          <span class="tl-when">2021</span>
+          <span class="tl-what">CRM Analyst</span>
+          <span class="tl-where">NAY Electrodom, Bratislava</span>
+        </li>
+        <li>
+          <span class="tl-when">2019 – 2022</span>
+          <span class="tl-what">BSc Managerial Mathematics, studied for 3 years</span>
+          <span class="tl-where">Comenius University, Bratislava</span>
+        </li>   
+        <p class="tl-also">
+        Alongside studying I've also worked in stocks sales, hotel reception, bar and
+        interpreting, in Slovakia and Ireland.
+        </p>
+      </ol>
+
+    </div>
+    <!-- The green meets the water here -->
+    {% include waves.html class="waves-surface" %}
+  </section>
+
+  <!-- ===================== HOBBIES ===================== -->
+  <section class="dive" id="hobbies" aria-labelledby="dive-title">
+    <div class="wrap dive-intro">
+      <h2 id="dive-title">Hobbies</h2>
+      <p>Off job, I'm usually in the water</p>
+    </div>
+
+    <div class="wrap dive-body">
+      <aside class="gauge" aria-hidden="true">
+        <div class="gauge-readout"><span data-depth-readout>0.0</span> m</div>
+        <div class="gauge-track">
+          <span class="tick" style="--d:0">0</span>
+          <span class="tick" style="--d:5">0.5</span>
+          <span class="tick" style="--d:10">1.0</span>
+          <span class="tick" style="--d:15">5.0</span>
+          <span class="tick" style="--d:18">10.0</span>
+          <span class="gauge-marker"></span>
+        </div>
+      </aside>
+
+      
+      <div class="stations">
+        <article class="station" data-depth="0">
+          <p class="station-depth">0 m, on the surface</p>
+          <h3>Sailing</h3>
+          <p>
+            I enjoy sailing on the Irish west coast and have sailed in North Carolina, and the Mediterranean.
+          </p>
+          <figure class="photo-slot">
+            <div class="photo-placeholder">Big Beautiful Photo</div>
+            <figcaption>North Carolina, 2025</figcaption>
+          </figure>
+        </article>
+
+        <article class="station" data-depth="0.5">
+          <p class="station-depth">0.5 to 1.0 m, Professional Swimming</p>
+          <h3>Professional Swimming</h3>
+          <p>
+            I swim competitively with the University of Galway swim club,
+            up to Irish Nationals level. My main strokes are 50m and 100m freestyle and 50m butterfly.
+          </p>
+          <figure class="photo-slot">
+            <div class="photo-placeholder">Big Beautiful Photo</div>
+            <figcaption>Our big beautiful team</figcaption>
+          </figure>
+        </article>
+
+        <article class="station" data-depth="10">
+          <p class="station-depth">Down to 10 m</p>
+          <h3>Scuba diving</h3>
+          <p>
+            Avid scuba diver, certified to 30 m. I enjoy exploring wrecks and reefs, and photographing the underwater world. Working towards my CMAS 2*
+            certification and planning a trip to the Gran Canaria wrecks in 2027.
+          </p>
+          <figure class="photo-slot">
+            <div class="photo-placeholder">Big Beautiful Photo</div>
+            <figcaption>Indonesia, Bali 2026</figcaption>
+          </figure>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="projects" id="projects" aria-labelledby="projects-title">
+    <div class="wrap projects-intro">
+      <h2 id="projects-title">Projects</h2>
+      <p>
+        Work from data teams, finance systems and university. Employer projects are described
+        rather than published, so the diagrams use generic names and no real data.
+      </p>
+    </div>
+
+    <div class="wrap pool">
+      <h3>At work</h3>
+      <ul class="cards">
+        {% for p in sorted %}{% if p.group == "work" %}
+        <li style="--i: {{ forloop.index0 }}">
+          <a class="card" href="{{ p.url | relative_url }}">
+            <span class="card-org">{{ p.org }}, {{ p.period }}</span>
+            <span class="card-title">{{ p.title }}</span>
+            <span class="card-summary">{{ p.card_summary | default: p.summary }}</span>
+            <span class="card-tags">{% for s in p.stack limit: 3 %}<span>{{ s }}</span>{% endfor %}</span>
+            <span class="card-cta">Read the case study</span>
+          </a>
+        </li>
+        {% endif %}{% endfor %}
+      </ul>
+    </div>
+
+    <div class="wrap pool">
+      <h3>At university</h3>
+      <ul class="cards">
+        {% for p in sorted %}{% if p.group == "university" %}
+        <li style="--i: {{ forloop.index0 }}">
+          <a class="card" href="{{ p.url | relative_url }}">
+            <span class="card-org">{{ p.org }}, {{ p.period }}</span>
+            <span class="card-title">{{ p.title }}</span>
+            <span class="card-summary">{{ p.card_summary | default: p.summary }}</span>
+            <span class="card-tags">{% for s in p.stack limit: 3 %}<span>{{ s }}</span>{% endfor %}</span>
+            <span class="card-cta">Read the case study</span>
+          </a>
+        </li>
+        {% endif %}{% endfor %}
+        {% for p in site.data.code_projects %}
+        <li style="--i: {{ forloop.index0 | plus: 4 }}">
+          <a class="card card-code" href="https://github.com/{{ site.github_username }}/{{ p.repo }}">
+            <span class="card-org">{{ p.org }}, {{ p.period }}</span>
+            <span class="card-title">{{ p.title }}</span>
+            <span class="card-summary">{{ p.summary }}</span>
+            <span class="card-tags">{% for s in p.stack %}<span>{{ s }}</span>{% endfor %}</span>
+            <span class="card-cta">View the code on GitHub</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+
+</main>

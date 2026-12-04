@@ -1,0 +1,19 @@
+title: Max Rygan
+author: Max Rygan
+description: Business Information Systems student in Galway. Reporting automation, data and ERP systems.
+
+url: "https://Ultimate-Chicken.github.io"
+baseurl: ""
+
+github_username: Ultimate-Chicken
+email: rygamax@gmail.com
+linkedin: https://www.linkedin.com/in/max-rygan
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+markdown: kramdown
+exclude:
+  - README.md
