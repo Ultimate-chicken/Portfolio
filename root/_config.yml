@@ -2,8 +2,8 @@ title: Max Rygan
 author: Max Rygan
 description: Business Information Systems student in Galway. Reporting automation, data and ERP systems.
 
-url: "https://ultimate-chicken.github.io/Portfolio/"
-baseurl: ""
+url: "https://ultimate-chicken.github.io"
+baseurl: "/Portfolio"
 
 github_username: Ultimate-Chicken
 email: rygamax@gmail.com
