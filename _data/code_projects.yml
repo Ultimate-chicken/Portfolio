@@ -1,0 +1,23 @@
+# Projects whose code is public on GitHub. Their cards link straight to the repo.
+# "repo" is the repository name under your GitHub account.
+
+- title: Leasr
+  org: University of Galway
+  period: 2025
+  summary: Leasing system for a hypothetical business, with its own website and Java application.
+  stack: [Java, OOP, HTML/CSS]
+  repo: leasr
+
+- title: Gridrunner
+  org: University of Galway
+  period: 2024
+  summary: Website for a fictional cybersecurity company.
+  stack: [HTML, CSS, JavaScript]
+  repo: gridrunner
+
+- title: Cryptography portfolio
+  org: UNC Wilmington
+  period: 2025
+  summary: DES, a Diffie-Hellman man-in-the-middle attack and classical ciphers, implemented from coursework.
+  stack: [Python]
+  repo: cryptography
