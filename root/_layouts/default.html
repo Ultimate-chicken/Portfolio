@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+{% if page.body_class == 'page-home' %}{% assign navbase = '' %}{% else %}{% assign navbase = '/' | relative_url %}{% endif %}
+<body class="{{ page.body_class }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  {% if page.body_class == 'page-home' %}
+  <!-- Transparent header over the hero. Slides away once you scroll past it. -->
+  <header class="site-header initial-header" id="initial-header">
+    <nav aria-label="Main">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#hobbies">Hobbies</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+  </header>
+  {% endif %}
+
+  <!-- Solid header that stays at the top. On the home page it slides in after the hero. -->
+  <header class="site-header main-header{% unless page.body_class == 'page-home' %} is-pinned{% endunless %}" id="main-header">
+    <a class="wordmark" href="{{ navbase }}#top">{{ site.author }}</a>
+    <nav aria-label="Sections">
+      <a class="nav-link" href="{{ navbase }}#about">About</a>
+      <a class="nav-link" href="{{ navbase }}#hobbies">Hobbies</a>
+      <a class="nav-link{% if page.body_class == 'page-project' %} active{% endif %}" href="{{ navbase }}#projects"{% if page.body_class == 'page-project' %} aria-current="page"{% endif %}>Projects</a>
+      <a class="nav-link" href="{{ navbase }}#contact">Contact</a>
+    </nav>
+  </header>
+
+  {{ content }}
+
+  <footer class="site-footer" id="contact">
+    <p>Get in touch</p>
+    <ul>
+      <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><a href="https://github.com/{{ site.github_username }}">GitHub</a></li>
+      <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+    </ul>
+  </footer>
+
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+---
+layout: default
+body_class: page-project
+---
+{% assign sorted = site.projects | sort: "order" %}
+{% assign idx = 0 %}
+{% for p in sorted %}{% if p.url == page.url %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
+{% assign next_idx = idx | plus: 1 %}
+{% if next_idx >= sorted.size %}{% assign next_idx = 0 %}{% endif %}
+{% assign next = sorted[next_idx] %}
+
+<main id="main">
+  <header class="project-head">
+    <div class="wrap">
+      <a class="back" href="{{ '/' | relative_url }}#projects">All projects</a>
+      <p class="project-org">{{ page.org }}</p>
+      <h1>{{ page.title }}</h1>
+      <p class="project-summary">{{ page.summary }}</p>
+
+      <dl class="facts">
+        <div><dt>When</dt><dd>{{ page.period }}</dd></div>
+        <div><dt>My role</dt><dd>{{ page.role }}</dd></div>
+        <div><dt>Team</dt><dd>{{ page.team }}</dd></div>
+        <div><dt>Tools</dt><dd>{{ page.stack | join: ", " }}</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <article class="project-body wrap">
+    {{ content }}
+
+    {% if page.note %}
+    <p class="project-note">{{ page.note }}</p>
+    {% endif %}
+  </article>
+
+  <nav class="project-next wrap" aria-label="Next project">
+    <span>Next project</span>
+    <a href="{{ next.url | relative_url }}">{{ next.title }}</a>
+  </nav>
+</main>
+
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: "base",
+    flowchart: { curve: "basis" },
+    themeVariables: {
+      fontFamily: "Instrument Sans, system-ui, sans-serif",
+      fontSize: "15px",
+      primaryColor: "#E3F2F7",
+      primaryBorderColor: "#1B4332",
+      primaryTextColor: "#10291F",
+      secondaryColor: "#F1F7F4",
+      tertiaryColor: "#F1F7F4",
+      lineColor: "#2D6A4F",
+      clusterBkg: "#F6FAF8",
+      clusterBorder: "#9DBFAF",
+      actorBkg: "#E3F2F7",
+      actorBorder: "#1B4332",
+      noteBkgColor: "#FBF1DC",
+      noteBorderColor: "#D9A441"
+    }
+  });
+</script>
